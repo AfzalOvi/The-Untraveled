@@ -28,11 +28,11 @@ export default function Hero() {
         className="absolute inset-0 scale-110 will-change-transform"
       >
         <Image
-          src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=85&auto=format&fit=crop"
-          alt="Cinematic mountain landscape"
+          src="https://img.sanishtech.com/u/97152d44434dbbc3dd3e2dbf9b321513.jpeg"
+          alt="Cinematic travel hero"
           fill
           priority
-          className="object-cover object-center"
+          className="object-cover object-top"
           sizes="100vw"
         />
       </motion.div>
